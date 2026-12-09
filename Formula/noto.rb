@@ -1,9 +1,9 @@
 class Noto < Formula
   desc "Generate clean commit messages in a snap! ✨"
   homepage "https://noto.snelusha.dev"
-  version "1.3.8"
+  version "1.3.9"
   url "https://registry.npmjs.org/@snelusha/noto/-/noto-#{version}.tgz"
-  sha256 "8d0c3b98bb58224a1baef25565d2956778abeee15891829dcb6293759a859cfc"
+  sha256 "ae82fd6e1040def3c29e96fd1d86d97ca7b1653e64be30d0f9992a8a0e7e74a9"
   license "MIT"
 
   depends_on "node"
